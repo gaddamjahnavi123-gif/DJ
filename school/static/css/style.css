@@ -1,0 +1,138 @@
+/* General body */
+body {
+    font-family: 'Varela Round', 'Roboto', sans-serif;
+    background: #f7f7f7;
+    margin-top: 50px;
+}
+
+/* Navbar */
+.navbar-inverse {
+    background-color: #435d7d;
+    border-color: #435d7d;
+}
+.navbar-inverse .navbar-brand {
+    color: #fff;
+    font-weight: bold;
+}
+.navbar-inverse .navbar-brand:hover {
+    color: #FFC107;
+}
+.navbar-inverse .navbar-nav > li > a {
+    color: #fff;
+    transition: 0.3s;
+}
+.navbar-inverse .navbar-nav > li > a:hover,
+.navbar-inverse .navbar-nav > li.active > a {
+    background: #30415a;
+    color: #FFC107;
+}
+.navbar-inverse .navbar-toggle .icon-bar {
+    background: #fff;
+}
+
+/* Table wrapper */
+.table-wrapper {
+    background: #fff;
+    padding: 20px 25px;
+    margin: 30px 0;
+    border-radius: 8px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.05);
+}
+.table-title {
+    padding: 16px 30px;
+    margin: -20px -25px 10px;
+    background: #435d7d;
+    color: #fff;
+    border-radius: 8px 8px 0 0;
+}
+.table-title h2 {
+    margin: 5px 0 0;
+    font-size: 24px;
+}
+.table-title .btn {
+    float: right;
+    font-size: 13px;
+    border: none;
+    min-width: 130px;
+    border-radius: 4px;
+    margin-left: 5px;
+    color: #fff;
+}
+.btn-success {
+    background-color: #4CAF50;
+    border-color: #4CAF50;
+}
+.table.table-striped.table-hover tbody tr:hover {
+    background: #f5f5f5;
+}
+.table th, .table td {
+    text-align: center;
+    vertical-align: middle !important;
+}
+.table td img {
+    border-radius: 5px;
+}
+a.edit i:hover {
+    color: #FFC107;
+}
+a.delete i:hover {
+    color: #F44336;
+}
+
+/* Modal */
+.modal-header {
+    background: #435d7d;
+    color: #fff;
+    border-bottom: none;
+    text-align: center;
+    border-radius: 5px 5px 0 0;
+}
+.modal-footer {
+    border-top: none;
+    text-align: center;
+}
+.form-control {
+    border-radius: 4px;
+    box-shadow: none;
+    border-color: #dce1e7;
+}
+
+/* Forms for Edit/Delete pages */
+.container {
+    max-width: 500px;
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin: 50px auto;
+    text-align: center;
+}
+h2 {
+    color: #435d7d;
+    margin-bottom: 20px;
+}
+p {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 14px;
+    min-width: 100px;
+    transition: 0.3s;
+}
+.btn-danger {
+    background-color: #F44336;
+    border-color: #F44336;
+    color: #fff;
+}
+.btn-danger:hover {
+    background-color: #d32f2f;
+    border-color: #d32f2f;
+}
+.btn-default {
+	 background-color: #f2f2f2;
+}
